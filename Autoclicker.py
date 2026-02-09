@@ -13,7 +13,7 @@ class AutoClickerApp(ctk.CTk):
         super().__init__()
 
         # Window Setup
-        self.title("High-Performance Global Autoclicker")
+        self.title("xejj")
         self.geometry("400x450")
         self.resizable(False, False)
 
